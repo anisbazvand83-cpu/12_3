@@ -1,0 +1,21 @@
+#include <cmath>
+#include <iostream>
+using namespace std;
+main()
+{float a,b,c;
+cout<<"enter the coefficients of a quadratic equation:"<<endl;
+cout<<a;
+cin>>a;
+cout<<b;
+cin>>b;
+cout<<c;
+cin>>c;
+cout<<"the equationis:"<<a<<"*x*x+"<<b<<"*x+"<<c<<"=0"<<endl;
+float d=b*b-4*a*c;
+float sqrtd=sqrt(d);
+float x1=((-b+sqrtd)/(2*a));
+float x2=((-b-sqrtd)/(2*a));
+cout<<"the soloutions are:"<<endl;
+cout<<"x1="<<x1<<endl;
+cout<<"x2="<<x2<<endl;
+}
